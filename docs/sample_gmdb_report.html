@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Variable Annuity GMDB Valuation Report</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:linear-gradient(135deg,#fdfaf5,#fff4e6,#fae8d0);color:#3d2b1f;margin:0;padding:32px;}
+.wrap{max-width:960px;margin:0 auto;background:#fffcf8;border:1px solid #efd8c2;border-radius:18px;padding:32px;}
+h1{color:#7c2d12;margin-top:0;} h2{color:#9a3412;border-bottom:1px solid #efd8c2;padding-bottom:6px;}
+table{width:100%;border-collapse:collapse;margin-top:12px;} th,td{padding:9px 12px;border-bottom:1px solid #f3e2cf;text-align:left;} th{background:#fff4e6;color:#7c2d12;}
+</style></head><body><div class="wrap">
+<h1>Variable Annuity GMDB Rider Valuation &amp; CTE Capital Report</h1>
+<p>Risk-Neutral Monte Carlo Comparison: Return-of-Premium (ROP) vs Annual High-Water Mark Ratchet ($100,000 Initial Premium, Age 60, 15Y)</p>
+<h2>Expected PV vs CTE90 Tail Capital</h2>
+<svg viewBox="0 0 720 148" width="100%" xmlns="http://www.w3.org/2000/svg"><rect width="720" height="148" rx="12" fill="#fffcf8" stroke="#efd8c2"/><text x="16" y="40" font-size="13" fill="#3d2b1f" font-weight="700">ROP GMDB</text><rect x="145" y="22" width="286.5" height="16" rx="5" fill="#fed7aa"/><rect x="145" y="40" width="72.1" height="16" rx="5" fill="#c2410c"/><text x="439.5" y="35" font-size="11" fill="#7c2d12">CTE90=$1,632 | PV=$411 (3.1 bps)</text><text x="16" y="92" font-size="13" fill="#3d2b1f" font-weight="700">RATCHET GMDB</text><rect x="145" y="74" width="410.0" height="16" rx="5" fill="#fed7aa"/><rect x="145" y="92" width="179.6" height="16" rx="5" fill="#c2410c"/><text x="563.0" y="87" font-size="11" fill="#7c2d12">CTE90=$2,336 | PV=$1,023 (7.7 bps)</text></svg>
+<table><thead><tr><th>Rider Design</th><th>Expected PV</th><th>Fair Rider Fee</th><th>CTE70 Capital</th><th>CTE90 Capital</th><th>ITM Path Prob</th></tr></thead>
+<tbody><tr><td><strong>ROP</strong></td><td>$410.97</td><td><strong>3.1 bps/yr</strong></td><td>$1,094</td><td>$1,632</td><td>81.5%</td></tr><tr><td><strong>RATCHET</strong></td><td>$1,023.39</td><td><strong>7.7 bps/yr</strong></td><td>$1,805</td><td>$2,336</td><td>100.0%</td></tr></tbody></table>
+</div></body></html>

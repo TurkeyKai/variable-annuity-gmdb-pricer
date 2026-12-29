@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "variable-annuity-gmdb-pricer"
+version = "0.1.0"
+description = "Stochastic Variable Annuity GMDB (Return-of-Premium & Annual Ratchet) rider pricer with fair fee bps & CTE70/90 capital"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+
+[project.scripts]
+variable-annuity-gmdb-pricer = "va_gmdb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
